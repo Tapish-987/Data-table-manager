@@ -1,0 +1,9 @@
+services:
+  data-table-manager:
+    build: .
+    container_name: data-table-manager-container_name
+    ports:
+     - "3000:3000"
+    volumes:
+      - .:/app
+    restart: unless-stopped
